@@ -4,3 +4,4 @@
 *.psb filter=lfs diff=lfs merge=lfs -text
 *.jpg filter=lfs diff=lfs merge=lfs -text
 *.mov filter=lfs diff=lfs merge=lfs -text
+Bdddaynitita2025/** filter=lfs diff=lfs merge=lfs -text
